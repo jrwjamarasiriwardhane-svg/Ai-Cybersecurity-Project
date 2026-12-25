@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-12-23T07:00:00Z",
+      "source": "lab",
+      "event_type": "linux.ssh_login_failed",
+      "host": "kali-lab",
+      "username": "admin",
+      "src_ip": "192.168.56.10",
+      "message": "Failed password for admin from 192.168.56.10 port 51512 ssh2",
+      "raw": "Dec 23 12:30:00 kali sshd[1234]: Failed password for admin from 192.168.56.10 port 51512 ssh2"
+    },
+    {
+      "timestamp": "2026-12-23T07:01:00Z",
+      "source": "lab",
+      "event_type": "linux.ssh_login_success",
+      "host": "kali-lab",
+      "username": "student",
+      "src_ip": "192.168.56.10",
+      "message": "Accepted publickey for student from 192.168.56.10",
+      "raw": "Dec 23 12:31:00 kali sshd[1235]: Accepted publickey for student from 192.168.56.10"
+    }
+  ]
+}
